@@ -1,0 +1,139 @@
+/* =========================
+   STYLE UMUM HALAMAN
+========================= */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    background: linear-gradient(to right, #2e7d32, #66bb6a);
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* =========================
+   NAVIGATION MENU
+========================= */
+
+nav {
+    background-color: #e0e0e0;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    margin: 0 15px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #2e7d32;
+}
+
+/* =========================
+   FIELDSET BOX
+========================= */
+
+fieldset {
+    border-radius: 10px;
+    border: 2px solid #2e7d32;
+    padding: 10px;
+    margin: 10px;
+    background-color: white;
+}
+
+legend {
+    font-weight: bold;
+    color: #2e7d32;
+}
+
+/* =========================
+   LIST STYLE
+========================= */
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* =========================
+   TABLE STYLE
+========================= */
+
+table {
+    border-collapse: collapse;
+    width: 90%;
+    margin: 20px auto;
+    background-color: white;
+}
+
+th {
+    background-color: #2e7d32;
+    color: white;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+/* =========================
+   PROFILE CONTENT
+========================= */
+
+.profile {
+    padding: 20px;
+}
+
+.profile h2 {
+    color: #2e7d32;
+}
+
+/* =========================
+   GALLERY STYLE
+========================= */
+
+.gallery {
+    text-align: center;
+    padding: 10px;
+}
+
+.gallery img {
+    width: 150px;
+    height: 110px;
+    margin: 8px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 6px gray;
+    transition: transform 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.1);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #2e7d32;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
